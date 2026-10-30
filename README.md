@@ -40,7 +40,7 @@ Computer Science graduate (2026) with hands-on internship experience shipping pr
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>🥇</h3><b>Smart India Hackathon</b><br/>Winner</td>
+<!-- <td align="center" width="25%"><h3>🥇</h3><b>Smart India Hackathon</b><br/>Winner</td> -->
 <td align="center" width="25%"><h3>🚀</h3><b>Nirman Hackathon</b><br/>Finalist</td>
 <td align="center" width="25%"><h3>🧩</h3><b>LeetCode</b><br/>1480+ rating · Top 40% globally</td>
 <td align="center" width="25%"><h3>🌐</h3><b>Open Source</b><br/>PR to OpenTelemetry JS</td>
